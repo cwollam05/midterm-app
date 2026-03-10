@@ -1,0 +1,192 @@
+
+╭─── Claude Code v2.1.63 ──────────────────────────────────────────────────────╮
+│                                                    │ Tips for getting        │
+│                Welcome back Connery!               │ started                 │
+│                                                    │ Run /init to create a … │
+│                       ▐▛███▜▌                      │ ─────────────────────── │
+│                      ▝▜█████▛▘                     │ Recent activity         │
+│                        ▘▘ ▝▝                       │ No recent activity      │
+│                                                    │                         │
+│    Sonnet 4.6 · Claude Pro · co816784@ucf.edu's    │                         │
+│    Organization                                    │                         │
+│           ~\OneDrive\UCF\dig4503c\Week 7           │                         │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+❯ Create a simple landing page for my web project.                          
+                                                                            
+  Requirements:                                                             
+  - Project title                                                           
+  - Short description                                                       
+  - Write html in index.html                                                
+  - Basic styling using style.css                                           
+  - Clean modern layout                                                     
+  - Not a default template                                                  
+                                                                            
+  Project name: TrackFit                                                    
+  Description: A simple workout tracker that lets users log exercises and   
+  monitor progress.                                                         
+
+● Let me check the existing files first.
+
+● Read 2 files (ctrl+o to expand)
+
+● Write(index.html)
+  ⎿  Added 87 lines, removed 11 lines
+       1 -<!DOCTYPE html>                                               
+       2 -<html lang="en">                                              
+       3 -<head>                                                        
+       4 -    <meta charset="UTF-8">                                    
+       5 -    <meta name="viewport" content="width=device-width, initial-
+         -scale=1.0">                                                   
+       6 -    <title>Document</title>                                   
+       7 -</head>                                                       
+       8 -<body>                                                        
+       9 -                                                              
+      10 -</body>                                                       
+      11 -</html>                                                        
+       1   No newline at end of file
+       2 +<!DOCTYPE html>                                                
+       3 +<html lang="en">                                               
+       4 +<head>                                                         
+       5 +    <meta charset="UTF-8">                                     
+       6 +    <meta name="viewport" content="width=device-width, initial-
+         +scale=1.0">                                                    
+       7 +    <title>TrackFit</title>                                    
+       8 +    <link rel="stylesheet" href="style.css">                   
+       9 +</head>                                                        
+      10 +<body>                                                         
+      11 +                                                               
+      12 +    <header class="navbar">                                    
+      13 +        <span class="logo">TrackFit</span>                     
+      14 +        <nav>                                                  
+      15 +            <a href="#features">Features</a>                   
+      16 +            <a href="#cta" class="btn-nav">Get Started</a>     
+      17 +        </nav>                                                 
+      18 +    </header>                                                  
+      19 +                                                               
+      20 +    <section class="hero">                                     
+      21 +        <div class="hero-content">                             
+      22 +            <p class="eyebrow">Your fitness journey, simplified
+         +</p>                                                           
+      23 +            <h1>Track Every Rep.<br>Own Your Progress.</h1>    
+      24 +            <p class="hero-desc">TrackFit is a simple workout t
+         +racker that lets you log exercises and monitor your progress — 
+         +no noise, no clutter, just results.</p>                        
+      25 +            <div class="hero-actions">                         
+      26 +                <a href="#cta" class="btn-primary">Start Tracki
+         +ng Free</a>                                                    
+      27 +                <a href="#features" class="btn-ghost">See How I
+         +t Works</a>                                                    
+      28 +            </div>                                             
+      29 +        </div>                                                 
+      30 +        <div class="hero-visual">                              
+      31 +            <div class="card-mock">                            
+      32 +                <div class="card-header">                      
+      33 +                    <span class="dot green"></span>            
+      34 +                    <span class="card-label">Today's Workout</s
+         +pan>                                                           
+      35 +                </div>                                         
+      36 +                <ul class="exercise-list">                     
+      37 +                    <li><span class="exercise-name">Bench Press
+         +</span><span class="exercise-sets">4 × 8 — 185 lb</span></li>  
+      38 +                    <li><span class="exercise-name">Pull-Ups</s
+         +pan><span class="exercise-sets">3 × 10 — BW</span></li>        
+      39 +                    <li><span class="exercise-name">Squat</span
+         +><span class="exercise-sets">5 × 5 — 225 lb</span></li>        
+      40 +                    <li><span class="exercise-name">Plank</span
+         +><span class="exercise-sets">3 × 60 sec</span></li>            
+      41 +                </ul>                                          
+      42 +                <div class="card-footer">                      
+      43 +                    <span class="stat">4 exercises</span>      
+      44 +                    <span class="stat">52 min</span>           
+      45 +                    <span class="stat highlight">+12% vs last w
+         +eek</span>                                                     
+      46 +                </div>                                         
+      47 +            </div>                                             
+      48 +        </div>                                                 
+      49 +    </section>                                                 
+      50 +                                                               
+      51 +    <section class="features" id="features">                   
+      52 +        <h2>Everything you need. Nothing you don't.</h2>       
+      53 +        <div class="features-grid">                            
+      54 +            <div class="feature-card">                         
+      55 +                <div class="feature-icon">📋</div>             
+      56 +                <h3>Log Workouts Fast</h3>                     
+      57 +                <p>Add exercises, sets, reps, and weight in sec
+         +onds. Built for speed so you stay focused on lifting.</p>      
+      58 +            </div>                                             
+      59 +            <div class="feature-card">                         
+      60 +                <div class="feature-icon">📈</div>             
+      61 +                <h3>Track Progress</h3>                        
+      62 +                <p>See how your lifts improve over time with cl
+         +ear, simple charts and weekly summaries.</p>                   
+      63 +            </div>                                             
+      64 +            <div class="feature-card">                         
+      65 +                <div class="feature-icon">🗂️</div>             
+      66 +                <h3>Exercise Library</h3>                      
+      67 +                <p>Browse hundreds of exercises or add your own
+         + custom movements to fit your routine.</p>                     
+      68 +            </div>                                             
+      69 +            <div class="feature-card">                         
+      70 +                <div class="feature-icon">🔔</div>             
+      71 +                <h3>Rest Timer</h3>                            
+      72 +                <p>Built-in rest timer keeps you on pace betwee
+         +n sets without leaving the app.</p>                            
+      73 +            </div>                                             
+      74 +        </div>                                                 
+      75 +    </section>                                                 
+      76 +                                                               
+      77 +    <section class="cta" id="cta">                             
+      78 +        <h2>Ready to level up your training?</h2>              
+      79 +        <p>Join thousands of people already tracking smarter wi
+         +th TrackFit.</p>                                               
+      80 +        <a href="#" class="btn-primary">Get Started — It's Free
+         +</a>                                                           
+      81 +    </section>                                                 
+      82 +                                                               
+      83 +    <footer>                                                   
+      84 +        <span>© 2026 TrackFit</span>                           
+      85 +    </footer>                                                  
+      86 +                                                               
+      87 +</body>                                                        
+      88 +</html>                                                        
+
+● Write(style.css)
+  ⎿  Wrote 286 lines to style.css
+       1 /* ─── Reset & Base ─────────────────────────────────────────── 
+         */
+       2 *, *::before, *::after { box-sizing: border-box; margin: 0; padd
+         ing: 0; }
+       3 
+       4 :root {
+       5     --bg:        #0f1117;
+       6     --surface:   #1a1d27;
+       7     --border:    #2a2d3e;
+       8     --accent:    #6c63ff;
+       9     --accent-lt: #8b85ff;
+      10     --green:     #22c55e;
+     … +276 lines (ctrl+o to expand)
+
+● Here's what was built for the TrackFit landing page:
+
+  index.html
+  - Sticky navbar with logo and nav links
+  - Hero section with headline, description, and two CTAs
+  - A mock workout card (visual element, no JS needed) showing what the app
+  looks like
+  - Features grid with 4 cards
+  - CTA banner section
+  - Simple footer
+
+  style.css
+  - Dark theme with a purple accent (#6c63ff)
+  - CSS custom properties for consistent theming
+  - Sticky glassmorphism navbar
+  - Smooth hover transitions on all interactive elements
+  - Responsive layout — stacks to single column on mobile
+  - No frameworks or external dependencies
+
+  The design uses a dark background with clean card surfaces, giving it a modern
+   dashboard/SaaS feel rather than a generic template look.
+
+✻ Brewed for 59s
